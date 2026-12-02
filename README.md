@@ -38,6 +38,12 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-sqids](https://github.com/ozkanozcan/laravel-sqids-rust) | Short, unique ids with Sqids | [![crates.io](https://img.shields.io/crates/v/laravel-sqids.svg)](https://crates.io/crates/laravel-sqids) | [vinkla/laravel-hashids](https://github.com/vinkla/laravel-hashids) |
 | [laravel-hashids](https://github.com/ozkanozcan/laravel-hashids-rust) | Hashids, compatible with ids from PHP vinkla/hashids | [![crates.io](https://img.shields.io/crates/v/laravel-hashids.svg)](https://crates.io/crates/laravel-hashids) | [vinkla/laravel-hashids](https://github.com/vinkla/laravel-hashids) |
 
+## Location data
+
+| Package | What it does | Version | PHP counterpart |
+|---|---|---|---|
+| [laravel-turkiye](https://github.com/ozkanozcan/laravel-turkiye-rust) | Turkish provinces, districts, neighbourhoods and postal codes | [![crates.io](https://img.shields.io/crates/v/laravel-turkiye.svg)](https://crates.io/crates/laravel-turkiye) | - |
+
 ## Security and utilities
 
 | Package | What it does | Version | PHP counterpart |
