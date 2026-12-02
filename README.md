@@ -25,6 +25,8 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
 | [laravel-mailgun](https://github.com/ozkanozcan/laravel-mailgun-rust) | Mailgun mail transport | [![crates.io](https://img.shields.io/crates/v/laravel-mailgun.svg)](https://crates.io/crates/laravel-mailgun) | [symfony/mailgun-mailer](https://github.com/symfony/mailgun-mailer) |
+| [laravel-postmark](https://github.com/ozkanozcan/laravel-postmark-rust) | Postmark mail transport | [![crates.io](https://img.shields.io/crates/v/laravel-postmark.svg)](https://crates.io/crates/laravel-postmark) | [symfony/postmark-mailer](https://github.com/symfony/postmark-mailer) |
+| [laravel-sendgrid](https://github.com/ozkanozcan/laravel-sendgrid-rust) | SendGrid mail transport | [![crates.io](https://img.shields.io/crates/v/laravel-sendgrid.svg)](https://crates.io/crates/laravel-sendgrid) | [s-ichikawa/laravel-sendgrid-driver](https://github.com/s-ichikawa/laravel-sendgrid-driver) |
 
 ## Routing, SEO and models
 
@@ -40,6 +42,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
+| [laravel-purifier](https://github.com/ozkanozcan/laravel-purifier-rust) | HTML sanitizing with named profiles | [![crates.io](https://img.shields.io/crates/v/laravel-purifier.svg)](https://crates.io/crates/laravel-purifier) | [mews/purifier](https://github.com/mews/purifier) |
 | [laravel-captcha](https://github.com/ozkanozcan/laravel-captcha-rust) | reCAPTCHA v2/v3, Cloudflare Turnstile and hCaptcha | [![crates.io](https://img.shields.io/crates/v/laravel-captcha.svg)](https://crates.io/crates/laravel-captcha) | [anhskohbo/no-captcha](https://github.com/anhskohbo/no-captcha) |
 | [laravel-geoip](https://github.com/ozkanozcan/laravel-geoip-rust) | IP geolocation with MaxMind, ipinfo and ip-api | [![crates.io](https://img.shields.io/crates/v/laravel-geoip.svg)](https://crates.io/crates/laravel-geoip) | [torann/geoip](https://github.com/torann/geoip), [stevebauman/location](https://github.com/stevebauman/location) |
 | [laravel-qrcode](https://github.com/ozkanozcan/laravel-qrcode-rust) | QR codes as SVG or PNG | [![crates.io](https://img.shields.io/crates/v/laravel-qrcode.svg)](https://crates.io/crates/laravel-qrcode) | [simplesoftwareio/simple-qrcode](https://github.com/simplesoftwareio/simple-qrcode) |
