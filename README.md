@@ -45,6 +45,12 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-world](https://github.com/ozkanozcan/laravel-world-rust) | Countries, states and cities with localized names (GeoNames, CLDR) | [![crates.io](https://img.shields.io/crates/v/laravel-world.svg)](https://crates.io/crates/laravel-world) | [nnjeim/world](https://github.com/nnjeim/world), [rinvex/countries](https://github.com/rinvex/countries) |
 | [laravel-turkiye](https://github.com/ozkanozcan/laravel-turkiye-rust) | Turkish provinces, districts, neighbourhoods and postal codes | [![crates.io](https://img.shields.io/crates/v/laravel-turkiye.svg)](https://crates.io/crates/laravel-turkiye) | - |
 
+## Validation, tax and finance
+
+| Package | What it does | Version | PHP counterpart |
+|---|---|---|---|
+| [laravel-iban](https://github.com/ozkanozcan/laravel-iban-rust) | IBAN and BIC validation and formatting | [![crates.io](https://img.shields.io/crates/v/laravel-iban.svg)](https://crates.io/crates/laravel-iban) | [globalcitizen/php-iban](https://github.com/globalcitizen/php-iban) |
+
 ## Security and utilities
 
 | Package | What it does | Version | PHP counterpart |
