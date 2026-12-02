@@ -52,6 +52,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-vat](https://github.com/ozkanozcan/laravel-vat-rust) | EU, UK, CH and NO VAT numbers (offline and VIES/HMRC) and VAT rates | [![crates.io](https://img.shields.io/crates/v/laravel-vat.svg)](https://crates.io/crates/laravel-vat) | [mpociot/vat-calculator](https://github.com/mpociot/vat-calculator), [ibericode/vat](https://github.com/ibericode/vat) |
 | [laravel-iban](https://github.com/ozkanozcan/laravel-iban-rust) | IBAN and BIC validation and formatting | [![crates.io](https://img.shields.io/crates/v/laravel-iban.svg)](https://crates.io/crates/laravel-iban) | [globalcitizen/php-iban](https://github.com/globalcitizen/php-iban) |
 | [laravel-postcodes](https://github.com/ozkanozcan/laravel-postcodes-rust) | Postal code validation for every country, optional GeoNames lookup | [![crates.io](https://img.shields.io/crates/v/laravel-postcodes.svg)](https://crates.io/crates/laravel-postcodes) | [axlon/laravel-postal-code-validation](https://github.com/axlon/laravel-postal-code-validation) |
+| [laravel-holidays](https://github.com/ozkanozcan/laravel-holidays-rust) | Public holidays and business days for 25+ countries | [![crates.io](https://img.shields.io/crates/v/laravel-holidays.svg)](https://crates.io/crates/laravel-holidays) | [azuyalabs/yasumi](https://github.com/azuyalabs/yasumi), [spatie/holidays](https://github.com/spatie/holidays) |
 
 ## Security and utilities
 
