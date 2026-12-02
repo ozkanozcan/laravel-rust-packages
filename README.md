@@ -19,6 +19,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-twilio](https://github.com/ozkanozcan/laravel-twilio-rust) | Twilio SMS, MMS, WhatsApp and voice notifications | [![crates.io](https://img.shields.io/crates/v/laravel-twilio.svg)](https://crates.io/crates/laravel-twilio) | [laravel-notification-channels/twilio](https://github.com/laravel-notification-channels/twilio) |
 | [laravel-netgsm](https://github.com/ozkanozcan/laravel-netgsm-rust) | NetGSM SMS notifications (Turkey) | [![crates.io](https://img.shields.io/crates/v/laravel-netgsm.svg)](https://crates.io/crates/laravel-netgsm) | - |
 | [laravel-iletimerkezi](https://github.com/ozkanozcan/laravel-iletimerkezi-rust) | İleti Merkezi SMS notifications (Turkey) | [![crates.io](https://img.shields.io/crates/v/laravel-iletimerkezi.svg)](https://crates.io/crates/laravel-iletimerkezi) | - |
+| [laravel-mutlucell](https://github.com/ozkanozcan/laravel-mutlucell-rust) | Mutlucell SMS notifications (Turkey) | [![crates.io](https://img.shields.io/crates/v/laravel-mutlucell.svg)](https://crates.io/crates/laravel-mutlucell) | [ardakilic/mutlucell](https://github.com/ardakilic/mutlucell) |
 
 ## Mail drivers
 
