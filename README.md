@@ -23,11 +23,13 @@ transports, commands, rules or middleware where they fit.
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
 | [laravel-sqids](https://github.com/ozkanozcan/laravel-sqids-rust) | Short, unique ids with Sqids | [![crates.io](https://img.shields.io/crates/v/laravel-sqids.svg)](https://crates.io/crates/laravel-sqids) | [vinkla/laravel-hashids](https://github.com/vinkla/laravel-hashids) |
+| [laravel-hashids](https://github.com/ozkanozcan/laravel-hashids-rust) | Hashids, compatible with ids from PHP vinkla/hashids | [![crates.io](https://img.shields.io/crates/v/laravel-hashids.svg)](https://crates.io/crates/laravel-hashids) | [vinkla/laravel-hashids](https://github.com/vinkla/laravel-hashids) |
 
 ## Security and utilities
 
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
+| [laravel-geoip](https://github.com/ozkanozcan/laravel-geoip-rust) | IP geolocation with MaxMind, ipinfo and ip-api | [![crates.io](https://img.shields.io/crates/v/laravel-geoip.svg)](https://crates.io/crates/laravel-geoip) | [torann/geoip](https://github.com/torann/geoip), [stevebauman/location](https://github.com/stevebauman/location) |
 | [laravel-qrcode](https://github.com/ozkanozcan/laravel-qrcode-rust) | QR codes as SVG or PNG | [![crates.io](https://img.shields.io/crates/v/laravel-qrcode.svg)](https://crates.io/crates/laravel-qrcode) | [simplesoftwareio/simple-qrcode](https://github.com/simplesoftwareio/simple-qrcode) |
 | [laravel-barcode](https://github.com/ozkanozcan/laravel-barcode-rust) | 1D barcodes: Code 128, EAN, UPC and more | [![crates.io](https://img.shields.io/crates/v/laravel-barcode.svg)](https://crates.io/crates/laravel-barcode) | [milon/barcode](https://github.com/milon/barcode) |
 
