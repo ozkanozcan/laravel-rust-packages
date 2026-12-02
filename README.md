@@ -67,6 +67,10 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-qrcode](https://github.com/ozkanozcan/laravel-qrcode-rust) | QR codes as SVG or PNG | [![crates.io](https://img.shields.io/crates/v/laravel-qrcode.svg)](https://crates.io/crates/laravel-qrcode) | [simplesoftwareio/simple-qrcode](https://github.com/simplesoftwareio/simple-qrcode) |
 | [laravel-barcode](https://github.com/ozkanozcan/laravel-barcode-rust) | 1D barcodes: Code 128, EAN, UPC and more | [![crates.io](https://img.shields.io/crates/v/laravel-barcode.svg)](https://crates.io/crates/laravel-barcode) | [milon/barcode](https://github.com/milon/barcode) |
 
+## Demo
+
+See every package working together in one app: [ozkanozcan/ozsuite-laravel-rust-demo](https://github.com/ozkanozcan/ozsuite-laravel-rust-demo).
+
 ## Install
 
 ```bash
