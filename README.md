@@ -49,6 +49,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
+| [laravel-vat](https://github.com/ozkanozcan/laravel-vat-rust) | EU, UK, CH and NO VAT numbers (offline and VIES/HMRC) and VAT rates | [![crates.io](https://img.shields.io/crates/v/laravel-vat.svg)](https://crates.io/crates/laravel-vat) | [mpociot/vat-calculator](https://github.com/mpociot/vat-calculator), [ibericode/vat](https://github.com/ibericode/vat) |
 | [laravel-iban](https://github.com/ozkanozcan/laravel-iban-rust) | IBAN and BIC validation and formatting | [![crates.io](https://img.shields.io/crates/v/laravel-iban.svg)](https://crates.io/crates/laravel-iban) | [globalcitizen/php-iban](https://github.com/globalcitizen/php-iban) |
 
 ## Security and utilities
