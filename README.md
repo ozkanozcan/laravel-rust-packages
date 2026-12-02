@@ -42,6 +42,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
+| [laravel-world](https://github.com/ozkanozcan/laravel-world-rust) | Countries, states and cities with localized names (GeoNames, CLDR) | [![crates.io](https://img.shields.io/crates/v/laravel-world.svg)](https://crates.io/crates/laravel-world) | [nnjeim/world](https://github.com/nnjeim/world), [rinvex/countries](https://github.com/rinvex/countries) |
 | [laravel-turkiye](https://github.com/ozkanozcan/laravel-turkiye-rust) | Turkish provinces, districts, neighbourhoods and postal codes | [![crates.io](https://img.shields.io/crates/v/laravel-turkiye.svg)](https://crates.io/crates/laravel-turkiye) | - |
 
 ## Security and utilities
