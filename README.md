@@ -63,6 +63,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | Package | What it does | Version | PHP counterpart |
 |---|---|---|---|
 | [laravel-trend](https://github.com/ozkanozcan/laravel-trend-rust) | Count, sum and average per period with empty periods filled, for charts | [![crates.io](https://img.shields.io/crates/v/laravel-trend.svg)](https://crates.io/crates/laravel-trend) | [flowframe/laravel-trend](https://github.com/flowframe/laravel-trend) |
+| [laravel-seed-generator](https://github.com/ozkanozcan/laravel-seed-generator-rust) | Generate seeders from existing table data | [![crates.io](https://img.shields.io/crates/v/laravel-seed-generator.svg)](https://crates.io/crates/laravel-seed-generator) | [orangehill/iseed](https://github.com/orangehill/iseed) |
 
 ## Security and utilities
 
