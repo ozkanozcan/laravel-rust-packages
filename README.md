@@ -35,7 +35,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 |---|---|---|---|
 | [laravel-404to301](https://github.com/ozkanozcan/laravel-404to301-rust) | Redirect 404s with 301s and log missing URLs | [![crates.io](https://img.shields.io/crates/v/laravel-404to301.svg)](https://crates.io/crates/laravel-404to301) | [ozkanozcan/Laravel404To301](https://github.com/ozkanozcan/Laravel404To301) |
 | [laravel-breadcrumbs](https://github.com/ozkanozcan/laravel-breadcrumbs-rust) | Breadcrumbs with HTML and JSON-LD output | [![crates.io](https://img.shields.io/crates/v/laravel-breadcrumbs.svg)](https://crates.io/crates/laravel-breadcrumbs) | [diglactic/laravel-breadcrumbs](https://github.com/diglactic/laravel-breadcrumbs) |
-| [laravel-slug](https://github.com/ozkanozcan/laravel-slug-rust) | URL slugs for models, Turkish-aware transliteration | [![crates.io](https://img.shields.io/crates/v/laravel-slug.svg)](https://crates.io/crates/laravel-slug) | - |
+| [laravel-slug](https://github.com/ozkanozcan/laravel-slug-rust) | URL slugs for models, Spatie-style options, Turkish-aware | [![crates.io](https://img.shields.io/crates/v/laravel-slug.svg)](https://crates.io/crates/laravel-slug) | [spatie/laravel-sluggable](https://github.com/spatie/laravel-sluggable) |
 | [laravel-sqids](https://github.com/ozkanozcan/laravel-sqids-rust) | Short, unique ids with Sqids | [![crates.io](https://img.shields.io/crates/v/laravel-sqids.svg)](https://crates.io/crates/laravel-sqids) | [vinkla/laravel-hashids](https://github.com/vinkla/laravel-hashids) |
 | [laravel-hashids](https://github.com/ozkanozcan/laravel-hashids-rust) | Hashids, compatible with ids from PHP vinkla/hashids | [![crates.io](https://img.shields.io/crates/v/laravel-hashids.svg)](https://crates.io/crates/laravel-hashids) | [vinkla/laravel-hashids](https://github.com/vinkla/laravel-hashids) |
 
@@ -58,6 +58,12 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-postcodes](https://github.com/ozkanozcan/laravel-postcodes-rust) | Postal code validation for every country, optional GeoNames lookup | [![crates.io](https://img.shields.io/crates/v/laravel-postcodes.svg)](https://crates.io/crates/laravel-postcodes) | [axlon/laravel-postal-code-validation](https://github.com/axlon/laravel-postal-code-validation) |
 | [laravel-holidays](https://github.com/ozkanozcan/laravel-holidays-rust) | Public holidays and business days for 25+ countries | [![crates.io](https://img.shields.io/crates/v/laravel-holidays.svg)](https://crates.io/crates/laravel-holidays) | [azuyalabs/yasumi](https://github.com/azuyalabs/yasumi), [spatie/holidays](https://github.com/spatie/holidays) |
 
+## Database and developer tools
+
+| Package | What it does | Version | PHP counterpart |
+|---|---|---|---|
+| [laravel-trend](https://github.com/ozkanozcan/laravel-trend-rust) | Count, sum and average per period with empty periods filled, for charts | [![crates.io](https://img.shields.io/crates/v/laravel-trend.svg)](https://crates.io/crates/laravel-trend) | [flowframe/laravel-trend](https://github.com/flowframe/laravel-trend) |
+
 ## Security and utilities
 
 | Package | What it does | Version | PHP counterpart |
@@ -66,7 +72,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 | [laravel-captcha](https://github.com/ozkanozcan/laravel-captcha-rust) | reCAPTCHA v2/v3, Cloudflare Turnstile and hCaptcha | [![crates.io](https://img.shields.io/crates/v/laravel-captcha.svg)](https://crates.io/crates/laravel-captcha) | [anhskohbo/no-captcha](https://github.com/anhskohbo/no-captcha) |
 | [laravel-geoip](https://github.com/ozkanozcan/laravel-geoip-rust) | IP geolocation with MaxMind, ipinfo and ip-api | [![crates.io](https://img.shields.io/crates/v/laravel-geoip.svg)](https://crates.io/crates/laravel-geoip) | [torann/geoip](https://github.com/torann/geoip), [stevebauman/location](https://github.com/stevebauman/location) |
 | [laravel-qrcode](https://github.com/ozkanozcan/laravel-qrcode-rust) | QR codes as SVG or PNG | [![crates.io](https://img.shields.io/crates/v/laravel-qrcode.svg)](https://crates.io/crates/laravel-qrcode) | [simplesoftwareio/simple-qrcode](https://github.com/simplesoftwareio/simple-qrcode) |
-| [laravel-barcode](https://github.com/ozkanozcan/laravel-barcode-rust) | 1D barcodes: Code 128, EAN, UPC and more | [![crates.io](https://img.shields.io/crates/v/laravel-barcode.svg)](https://crates.io/crates/laravel-barcode) | [milon/barcode](https://github.com/milon/barcode) |
+| [laravel-barcode](https://github.com/ozkanozcan/laravel-barcode-rust) | 1D and 2D barcodes: Code 128, EAN, UPC, PDF417, DataMatrix and more | [![crates.io](https://img.shields.io/crates/v/laravel-barcode.svg)](https://crates.io/crates/laravel-barcode) | [milon/barcode](https://github.com/milon/barcode) |
 
 ## Demo
 
