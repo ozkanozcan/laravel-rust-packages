@@ -93,7 +93,7 @@ OzSuite packages are community packages, not official Laravel packages, and are 
 
 ## Demo
 
-See every package working together in one app: [ozkanozcan/ozsuite-laravel-rust-demo](https://github.com/ozkanozcan/ozsuite-laravel-rust-demo).
+See every package working together in one app: [ozkanozcan/ozsuite-rust-demo](https://github.com/ozkanozcan/ozsuite-rust-demo).
 
 ## Install
 
